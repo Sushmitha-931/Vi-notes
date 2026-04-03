@@ -1,78 +1,20 @@
-# 📝 Vi-Notes
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-Vi-Notes is a real-time writing authenticity platform that helps verify whether content is genuinely written by humans. It monitors writing behavior such as typing patterns, pasted content, and session activity to detect AI-assisted or non-human input.
+# Run and deploy your AI Studio app
 
-The goal of Vi-Notes is to restore trust in digital writing by providing verifiable proof of authorship.
+This contains everything you need to run your app locally.
 
----
+View your app in AI Studio: https://ai.studio/apps/c5acc5d3-eeb6-4692-aed5-8e01a3e6d6ef
 
-## 🚀 Features
+## Run Locally
 
-### 🔐 User Login & Registration
-- Secure authentication system for users
-- Allows users to create accounts and log in
-- Enables personalized writing sessions
+**Prerequisites:**  Node.js
 
-### 📋 Detect Pasted Text
-- Identifies when users paste content instead of typing
-- Helps detect AI-generated or copied text
-- Flags suspicious input behavior
 
-### 💾 Save Writing Session Data
-- Stores user writing sessions
-- Saves activity logs and interaction data
-- Enables future analysis and reporting
-
----
-
-## 🛠️ Tech Stack
-
-**Frontend:**
-- React
-- TypeScript
-
-**Backend:**
-- Node.js
-- Express.js
-
-**Database:**
-- MongoDB
-
----
-
-## 🎯 Project Goal
-
-Vi-Notes aims to:
-- Ensure authenticity in written content
-- Help educators and professionals verify authorship
-- Detect AI-assisted writing patterns
-- Build trust in digital communication
-
----
-
-## 📌 Future Features
-
-- ✍️ Basic Writing Editor
-- ⌨️ Keystroke Timing Analysis
-- 📊 Authenticity Reports
-- 🤖 AI vs Human Writing Detection
-- 🔒 Privacy-focused Data Handling
-
----
-
-## 📂 Repository
-
-This repository contains the implementation of core features including authentication, pasted text detection, and session storage.
-
----
-
-## 🤝 Contribution
-
-Contributions are welcome! Feel free to fork the repository and submit a pull request.
-
----
-
-## 📧 Contact
-
-For queries or collaboration, feel free to reach out.
-
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

@@ -1,0 +1,5 @@
+{
+  "name": "Writing Session Manager",
+  "description": "A simple application for user login, registration, and saving writing sessions locally.",
+  "requestFramePermissions": []
+}
